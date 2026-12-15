@@ -6,7 +6,7 @@ pipeline {
   stages {
     stage ('hello') {
       steps {
-        echo 'webhook is working !'
+        echo 'webhook is working ! this is feature branch'
       }
     }
   }
